@@ -1,6 +1,7 @@
 ---
 title: "MEGA² II.15 - Karl Marx - Das Kapital. Kritik der politischen Ökonomie. Dritter Band. Hrsg. v. Friedrich Engels. Hamburg, 1894 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
+editor: "Friedrich Engels"
 source: "MEGA/MEGA² II.15 - Karl Marx - Das Kapital. Kritik der politischen Ökonomie. Dritter Band. Hrsg. v. Friedrich Engels. Hamburg, 1894 (Text).pdf"
 pages: 861
 ---

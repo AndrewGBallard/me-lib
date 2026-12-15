@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.1.1 - Karl Marx - Ökonomische Manuskripte 1857-58, Teil 1"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.1.1 - Karl Marx - Ökonomische Manuskripte 1857-58, Teil 1.pdf"
 pages: 314
 ---

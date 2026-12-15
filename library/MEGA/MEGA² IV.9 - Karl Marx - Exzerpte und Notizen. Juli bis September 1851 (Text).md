@@ -1,6 +1,6 @@
 ---
 title: "MEGA² IV.9 - Karl Marx - Exzerpte und Notizen. Juli bis September 1851 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² IV.9 - Karl Marx - Exzerpte und Notizen. Juli bis September 1851 (Text).pdf"
 pages: 553
 ---

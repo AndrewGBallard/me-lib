@@ -1,6 +1,6 @@
 ---
 title: "MECW 25 - Engels"
-author: "Karl Marx and Friedrich Engels"
+author: "Friedrich Engels"
 volume: 25
 source: "https://archive.org/download/MarxEngelsCollectedWorksVolume10MKarlMarx/Marx%20%26%20Engels%20Collected%20Works%20Volume%2025_%20Ka%20-%20Karl%20Marx_djvu.txt"
 ---

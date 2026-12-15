@@ -1,6 +1,6 @@
 ---
 title: "Karl Marx über Formen vorkapitalistischer Produktion (1879 - 80)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/Karl Marx über Formen vorkapitalistischer Produktion (1879 - 80).pdf"
 pages: 95
 ---

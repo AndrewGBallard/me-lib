@@ -1,6 +1,6 @@
 ---
 title: "MECW 35 - Karl Marx - Capital Volume I"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 volume: 35
 source: "https://archive.org/download/MarxEngelsCollectedWorksVolume10MKarlMarx/Marx%20%26%20Engels%20Collected%20Works%20Volume%2035_%20K%20-%20Karl%20Marx_djvu.txt"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.9 - Karl Marx -  Capital. A Critical Analysis of Capitalist Production, London 1887 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.9 - Karl Marx -  Capital. A Critical Analysis of Capitalist Production, London 1887 (Text).pdf"
 pages: 693
 ---

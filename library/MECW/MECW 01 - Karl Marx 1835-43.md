@@ -1,6 +1,6 @@
 ---
 title: "MECW 01 - Karl Marx 1835-43"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 volume: 1
 source: "https://archive.org/download/MarxEngelsCollectedWorksVolume10MKarlMarx/Marx%20%26%20Engels%20Collected%20Works%20Volume%201_%20Ka%20-%20Karl%20Marx_djvu.txt"
 ---

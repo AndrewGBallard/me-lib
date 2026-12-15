@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.2 (Band 35) - Karl Marx - Ökonomische Manuskripte und Schriften - 1858 - 1861"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.2 (Band 35) - Karl Marx - Ökonomische Manuskripte und Schriften - 1858 - 1861.pdf"
 pages: 298
 ---

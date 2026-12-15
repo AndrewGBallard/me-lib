@@ -1,6 +1,6 @@
 ---
 title: "Karl Marx - Die technologisch-historischen Exzerpte"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/Karl Marx - Die technologisch-historischen Exzerpte.pdf"
 pages: 176
 ---

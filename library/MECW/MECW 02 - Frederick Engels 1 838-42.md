@@ -1,6 +1,6 @@
 ---
 title: "MECW 02 - Frederick Engels 1 838-42"
-author: "Karl Marx and Friedrich Engels"
+author: "Friedrich Engels"
 volume: 2
 source: "https://archive.org/download/MarxEngelsCollectedWorksVolume10MKarlMarx/Marx%20%26%20Engels%20Collected%20Works%20Volume%202_%20Fr%20-%20Karl%20Marx_djvu.txt"
 ---

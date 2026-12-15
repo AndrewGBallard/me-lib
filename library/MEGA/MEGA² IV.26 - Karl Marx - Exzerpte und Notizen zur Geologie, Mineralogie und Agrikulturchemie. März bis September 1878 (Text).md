@@ -1,6 +1,6 @@
 ---
 title: "MEGA² IV.26 - Karl Marx - Exzerpte und Notizen zur Geologie, Mineralogie und Agrikulturchemie. März bis September 1878 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² IV.26 - Karl Marx - Exzerpte und Notizen zur Geologie, Mineralogie und Agrikulturchemie. März bis September 1878 (Text).pdf"
 pages: 697
 ---

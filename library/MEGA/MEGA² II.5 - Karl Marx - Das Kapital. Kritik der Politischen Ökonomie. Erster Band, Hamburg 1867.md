@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.5 - Karl Marx - Das Kapital. Kritik der Politischen Ökonomie. Erster Band, Hamburg 1867"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.5 - Karl Marx - Das Kapital. Kritik der Politischen Ökonomie. Erster Band, Hamburg 1867.pdf"
 pages: 662
 ---

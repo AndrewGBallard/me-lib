@@ -1,6 +1,6 @@
 ---
 title: "MECW 26 - Engels 1882-89"
-author: "Karl Marx and Friedrich Engels"
+author: "Friedrich Engels"
 volume: 26
 source: "https://archive.org/download/MarxEngelsCollectedWorksVolume10MKarlMarx/Marx%20%26%20Engels%20Collected%20Works%20Volume%2026_%20E%20-%20Karl%20Marx_djvu.txt"
 ---

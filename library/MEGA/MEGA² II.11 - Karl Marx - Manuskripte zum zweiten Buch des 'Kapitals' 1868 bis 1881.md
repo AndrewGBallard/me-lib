@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.11 - Karl Marx - Manuskripte zum zweiten Buch des 'Kapitals' 1868 bis 1881"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.11 - Karl Marx - Manuskripte zum zweiten Buch des 'Kapitals' 1868 bis 1881.pdf"
 pages: 824
 ---

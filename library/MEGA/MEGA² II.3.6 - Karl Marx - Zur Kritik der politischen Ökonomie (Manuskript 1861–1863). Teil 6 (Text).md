@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.3.6 - Karl Marx - Zur Kritik der politischen Ökonomie (Manuskript 1861–1863). Teil 6 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.3.6 - Karl Marx - Zur Kritik der politischen Ökonomie (Manuskript 1861–1863). Teil 6 (Text).pdf"
 pages: 502
 ---

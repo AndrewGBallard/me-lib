@@ -1,6 +1,6 @@
 ---
 title: "MEGA² IV.6 - Karl Marx - Exzerpte und Notizen. September 1846 bis Dezember 1847 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² IV.6 - Karl Marx - Exzerpte und Notizen. September 1846 bis Dezember 1847 (Text).pdf"
 pages: 987
 ---

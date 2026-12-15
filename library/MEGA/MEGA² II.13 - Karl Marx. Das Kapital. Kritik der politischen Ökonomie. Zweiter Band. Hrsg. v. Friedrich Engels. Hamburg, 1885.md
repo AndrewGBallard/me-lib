@@ -1,6 +1,7 @@
 ---
 title: "MEGA² II.13 - Karl Marx. Das Kapital. Kritik der politischen Ökonomie. Zweiter Band. Hrsg. v. Friedrich Engels. Hamburg, 1885"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
+editor: "Friedrich Engels"
 source: "MEGA/MEGA² II.13 - Karl Marx. Das Kapital. Kritik der politischen Ökonomie. Zweiter Band. Hrsg. v. Friedrich Engels. Hamburg, 1885.pdf"
 pages: 494
 ---

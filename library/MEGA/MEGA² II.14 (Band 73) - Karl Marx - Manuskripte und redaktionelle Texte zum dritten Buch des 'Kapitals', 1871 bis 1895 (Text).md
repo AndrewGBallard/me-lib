@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.14 (Band 73) - Karl Marx - Manuskripte und redaktionelle Texte zum dritten Buch des 'Kapitals', 1871 bis 1895 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.14 (Band 73) - Karl Marx - Manuskripte und redaktionelle Texte zum dritten Buch des 'Kapitals', 1871 bis 1895 (Text).pdf"
 pages: 378
 ---

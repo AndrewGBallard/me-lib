@@ -1,6 +1,6 @@
 ---
 title: "MEGA² I.14 - Karl Marx - Artikel · Entwürfe. Januar bis Dezember 1855 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² I.14 - Karl Marx - Artikel · Entwürfe. Januar bis Dezember 1855 (Text).pdf"
 pages: 838
 ---

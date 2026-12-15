@@ -1,6 +1,6 @@
 ---
 title: "MECW 36 - Karl Marx - Capital Volume II"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 volume: 36
 source: "https://archive.org/download/MarxEngelsCollectedWorksVolume10MKarlMarx/Marx%20%26%20Engels%20Collected%20Works%20Volume%2036_%20K%20-%20Karl%20Marx_djvu.txt"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "MEGA² IV.3 - Karl Marx - Exzerpte und Notizen. Sommer 1844 bis Anfang 1847 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² IV.3 - Karl Marx - Exzerpte und Notizen. Sommer 1844 bis Anfang 1847 (Text).pdf"
 pages: 439
 ---

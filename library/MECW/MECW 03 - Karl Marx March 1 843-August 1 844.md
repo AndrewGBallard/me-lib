@@ -1,6 +1,6 @@
 ---
 title: "MECW 03 - Karl Marx March 1 843-August 1 844"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 volume: 3
 source: "https://archive.org/download/MarxEngelsCollectedWorksVolume10MKarlMarx/Marx%20%26%20Engels%20Collected%20Works%20Volume%203_%20Ka%20-%20Karl%20Marx_djvu.txt"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "MEGA² IV.12 - Karl Marx - Exzerpte und Notizen. September 1853 bis Januar 1855 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² IV.12 - Karl Marx - Exzerpte und Notizen. September 1853 bis Januar 1855 (Text).pdf"
 pages: 997
 ---

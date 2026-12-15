@@ -1,6 +1,6 @@
 ---
 title: "MEGA² I.2 - Karl Marx - Artikel · Entwürfe. März 1843 bis August 1844 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² I.2 - Karl Marx - Artikel · Entwürfe. März 1843 bis August 1844 (Text).pdf"
 pages: 508
 ---

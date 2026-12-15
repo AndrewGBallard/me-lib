@@ -1,6 +1,6 @@
 ---
 title: "MEGA² IV.32 - Die Bibliotheken von Karl Marx und Friedrich Engels. Annotiertes Verzeichnis des ermittelten Bestandes"
-author: "Karl Marx and Friedrich Engels"
+author: "MEGA Editors (Library Catalog of Marx and Engels)"
 source: "MEGA/MEGA² IV.32 - Die Bibliotheken von Karl Marx und Friedrich Engels. Annotiertes Verzeichnis des ermittelten Bestandes.pdf"
 pages: 735
 ---

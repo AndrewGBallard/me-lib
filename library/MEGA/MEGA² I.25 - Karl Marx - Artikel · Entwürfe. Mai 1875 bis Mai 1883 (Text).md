@@ -1,6 +1,6 @@
 ---
 title: "MEGA² I.25 - Karl Marx - Artikel · Entwürfe. Mai 1875 bis Mai 1883 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² I.25 - Karl Marx - Artikel · Entwürfe. Mai 1875 bis Mai 1883 (Text).pdf"
 pages: 479
 ---

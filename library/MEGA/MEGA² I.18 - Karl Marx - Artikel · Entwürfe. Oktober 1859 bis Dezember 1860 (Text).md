@@ -1,6 +1,6 @@
 ---
 title: "MEGA² I.18 - Karl Marx - Artikel · Entwürfe. Oktober 1859 bis Dezember 1860 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² I.18 - Karl Marx - Artikel · Entwürfe. Oktober 1859 bis Dezember 1860 (Text).pdf"
 pages: 641
 ---

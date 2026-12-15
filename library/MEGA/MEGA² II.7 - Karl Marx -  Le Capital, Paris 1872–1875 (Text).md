@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.7 - Karl Marx -  Le Capital, Paris 1872–1875 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.7 - Karl Marx -  Le Capital, Paris 1872–1875 (Text).pdf"
 pages: 704
 ---

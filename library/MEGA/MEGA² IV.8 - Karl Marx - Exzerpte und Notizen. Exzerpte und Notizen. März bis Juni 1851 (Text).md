@@ -1,6 +1,6 @@
 ---
 title: "MEGA² IV.8 - Karl Marx - Exzerpte und Notizen. Exzerpte und Notizen. März bis Juni 1851 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² IV.8 - Karl Marx - Exzerpte und Notizen. Exzerpte und Notizen. März bis Juni 1851 (Text).pdf"
 pages: 754
 ---

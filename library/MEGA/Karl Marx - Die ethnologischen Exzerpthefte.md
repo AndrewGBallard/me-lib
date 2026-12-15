@@ -1,6 +1,6 @@
 ---
 title: "Karl Marx - Die ethnologischen Exzerpthefte"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/Karl Marx - Die ethnologischen Exzerpthefte.pdf"
 pages: 519
 ---

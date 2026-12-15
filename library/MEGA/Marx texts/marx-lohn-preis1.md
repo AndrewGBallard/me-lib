@@ -1,6 +1,6 @@
 ---
 title: "marx-lohn-preis1"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/Marx texts/marx-lohn-preis1.pdf"
 pages: 55
 ---

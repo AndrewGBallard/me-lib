@@ -1,6 +1,6 @@
 ---
 title: "MEGA² I.20 - Karl Marx - Artikel · Entwürfe. September 1864 bis September 1867 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² I.20 - Karl Marx - Artikel · Entwürfe. September 1864 bis September 1867 (Text).pdf"
 pages: 799
 ---

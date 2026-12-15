@@ -1,6 +1,6 @@
 ---
 title: "MEGA² I.22 - Karl Marx - Artikel · Entwürfe. März bis November 1871 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² I.22 - Karl Marx - Artikel · Entwürfe. März bis November 1871 (Text).pdf"
 pages: 715
 ---

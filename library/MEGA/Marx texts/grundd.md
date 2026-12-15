@@ -1,6 +1,6 @@
 ---
 title: "grundd"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/Marx texts/grundd.pdf"
 pages: 850
 ---

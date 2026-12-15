@@ -1,6 +1,6 @@
 ---
 title: "Karl Marx - Notes on Indian History (664 - 1858) (Moscow)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/Karl Marx - Notes on Indian History (664 - 1858) (Moscow).pdf"
 pages: 177
 ---

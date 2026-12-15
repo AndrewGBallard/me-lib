@@ -1,6 +1,6 @@
 ---
 title: "MEGA² II.4.2 - Karl Marx - Manuskripte 1863-1867 - Teil 2"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² II.4.2 - Karl Marx - Manuskripte 1863-1867 - Teil 2.pdf"
 pages: 916
 ---

@@ -1,6 +1,7 @@
 ---
 title: "MEGA² II.12 - Karl Marx. Das Kapital. Kritik der Politischen Ökonomie. Zweites Buch. Redaktionsmanuskript von Friedrich Engels 1884-1885 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
+editor: "Friedrich Engels"
 source: "MEGA/MEGA² II.12 - Karl Marx. Das Kapital. Kritik der Politischen Ökonomie. Zweites Buch. Redaktionsmanuskript von Friedrich Engels 1884-1885 (Text).pdf"
 pages: 481
 ---

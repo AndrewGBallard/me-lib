@@ -1,6 +1,6 @@
 ---
 title: "Karl Marx - Mathematische Manuskripte (Kronberg Ts., 1974)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/Karl Marx - Mathematische Manuskripte (Kronberg Ts., 1974).pdf"
 pages: 105
 ---

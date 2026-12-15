@@ -1,6 +1,6 @@
 ---
 title: "MEGA² I.10 - Karl Marx - Artikel · Entwürfe. Juli 1849 bis Juni 1851 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² I.10 - Karl Marx - Artikel · Entwürfe. Juli 1849 bis Juni 1851 (Text).pdf"
 pages: 661
 ---

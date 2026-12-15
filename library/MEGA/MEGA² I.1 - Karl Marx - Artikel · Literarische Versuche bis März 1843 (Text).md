@@ -1,6 +1,6 @@
 ---
 title: "MEGA² I.1 - Karl Marx - Artikel · Literarische Versuche bis März 1843 (Text)"
-author: "Karl Marx and Friedrich Engels"
+author: "Karl Marx"
 source: "MEGA/MEGA² I.1 - Karl Marx - Artikel · Literarische Versuche bis März 1843 (Text).pdf"
 pages: 830
 ---
