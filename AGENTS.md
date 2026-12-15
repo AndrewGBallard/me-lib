@@ -7,9 +7,10 @@ Read this file before you answer any question in this repository.
 ## Repository Layout
 
 ```text
-library/MECW/         All 50 volumes of Marx & Engels Collected Works (English)
-library/MEGA/         Marx-Engels-Gesamtausgabe texts from the MEGA archive
-indexes/catalog.md    List of every volume and file with sizes and paths
+library/MECW/                All 50 volumes of Marx & Engels Collected Works (English)
+library/Critical-Editions/   Critical historical editions (64 volumes, mostly German)
+library/Standalone-Works/    Standalone manuscripts and monographs (7 texts)
+indexes/catalog.md           List of every volume and file with authors, sizes, and paths
 ```
 
 ## How to Find Information

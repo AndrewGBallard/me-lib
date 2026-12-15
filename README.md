@@ -5,7 +5,8 @@ This private repository stores searchable Markdown editions of the Marx & Engels
 ## Directory Structure
 
 - `library/MECW/`: All 50 volumes of the Marx & Engels Collected Works in clean Markdown.
-- `library/MEGA/`: Converted texts from the MEGA archive.
+- `library/Critical-Editions/`: 64 critical historical editions in Markdown.
+- `library/Standalone-Works/`: 7 standalone manuscripts and monographs in Markdown.
 - `indexes/catalog.md`: Complete catalog of every file in the library.
 
 ## Use With an Agent
