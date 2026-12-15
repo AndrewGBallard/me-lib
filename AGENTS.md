@@ -1,6 +1,6 @@
 # Agent Instructions
 
-This repository (`me-lib`) is a private, searchable Markdown library of the Marx & Engels Collected Works (MECW, 50 volumes) and the Marx-Engels-Gesamtausgabe (MEGA).
+This repository (`me-lib`) is a private, searchable Markdown library of 121 texts by Karl Marx and Friedrich Engels across MECW, critical historical editions, and standalone works.
 
 Read this file before you answer any question in this repository.
 
